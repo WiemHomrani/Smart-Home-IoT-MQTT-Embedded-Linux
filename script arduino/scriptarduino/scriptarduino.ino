@@ -31,11 +31,11 @@ int wrongAttempts = 0;
 bool alarmAlertSent = false;
 
 // ===== WIFI CONFIGURATION =====
-const char* ssid = "Fixbox-78DA95";
-const char* password = "MzVjMWI1";
+const char* ssid = "************";
+const char* password = "***********";
 
 // ===== MQTT BROKER =====
-const char* mqtt_server = "192.168.0.8 ";
+const char* mqtt_server = "******** ";
 const int mqtt_port = 1883;
 // servo pinout 
 #define SERVO_PIN 4
