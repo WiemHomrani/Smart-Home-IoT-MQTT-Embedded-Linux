@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Smart Home Security Listener
+Comment=Automatic MQTT security monitoring
+Exec=gnome-terminal -- bash -lc "$HOME/start_security_listener.sh"
+Terminal=false
+X-GNOME-Autostart-enabled=true
